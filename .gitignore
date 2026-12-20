@@ -1,0 +1,99 @@
+# Environment and secrets
+*.pem
+*.key
+/browser-extension.crx
+/Tac/
+.env
+.env.local
+.env.*.local
+.env.*
+!.env.example
+
+# SQLite Database and user-specific library data
+data/library.db
+data/library.db-wal
+data/library.db-shm
+data/covers/
+data/exports/
+data/
+*.db
+*.sqlite3
+
+# Python build and cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual environments
+venv/
+.venv/
+env/
+ENV/
+/anime vault env/
+
+# Logs and temp files
+*.log
+*.tmp
+*.bak
+
+# IDE & OS files
+.vscode/
+.idea/
+*.swp
+Thumbs.db
+Desktop.ini
+
+# Personal watch lists and generated visual checks
+/Deleted Seen Anime 1.txt
+/Seen And Deleted Animes.txt
+/*-preview.png
+/final ui/
+/design/references/final ui/
+/design/previews/
+/tools/external-installers/
+
+# Local tooling
+.coverage
+htmlcov/
+# AUDIT-START: local audit evidence can contain paths and library inventories.
+/audit_logs/*
+!/audit_logs/CHANGES.md
+# AUDIT-END
+.pytest_cache/
+
+# Private runtime/resume artifacts and media, including outside data/.
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite-wal
+*.sqlite-shm
+*.fastresume
+*.torrent
+*.dmp
+*.mkv
+*.mp4
+*.avi
+*.webm
+
+# Private full-profile backups, even when saved outside data/.
+AnimeVault-profile-*.zip
+AnimeVault-profile-*.partial
